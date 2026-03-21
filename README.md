@@ -350,7 +350,7 @@ azure-breach-irp/
 
 Found a vulnerability? **Do not open a public issue.**
 
-Report via: **[security disclosure channel / email]**
+
 
 Expected response: acknowledgement within **48 hours**, resolution timeline within **5 business days**.
 
@@ -359,7 +359,6 @@ Expected response: acknowledgement within **48 hours**, resolution timeline with
 <div align="center">
 
 **Maintained by Collins Gora**
-[LinkedIn](https://linkedin.com/in/your-profile) · [TryHackMe](https://tryhackme.com) · [GitHub](https://github.com/your-username)
 
 *Reviewed after every SEV-1/SEV-2 incident · Updated quarterly*
 *Version 3.0 · March 2026 · CONFIDENTIAL*
